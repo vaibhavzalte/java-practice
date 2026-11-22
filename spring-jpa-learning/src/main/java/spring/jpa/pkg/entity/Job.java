@@ -1,5 +1,8 @@
 package spring.jpa.pkg.entity;
 
+import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -17,6 +20,7 @@ public class Job {
 
     private String company;
 
-    @ManyToMany(mappedBy = "jobs")
+    @ManyToMany(mappedBy = "jobs", cascade = CascadeType.PERSIST)
+    @JsonProperty(access=JsonProperty.Access.WRITE_ONLY)
     private List<Candidate> candidates;
 }

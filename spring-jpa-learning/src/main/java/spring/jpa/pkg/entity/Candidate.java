@@ -1,5 +1,6 @@
 package spring.jpa.pkg.entity;
 
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
 import lombok.Data;
 
@@ -17,11 +18,9 @@ public class Candidate {
 
     private String name;
 
-    private String email;
-
-    @ManyToMany
+    @ManyToMany(cascade = CascadeType.PERSIST)
     @JoinTable(
-            name = "applicant_job",
+            name = "candidate_job",
             joinColumns = @JoinColumn(name = "candidate_id"),
             inverseJoinColumns = @JoinColumn(name = "job_id")
     )
