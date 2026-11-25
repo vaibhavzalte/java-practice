@@ -6,7 +6,7 @@
 - [x] 4)Multithreading
 - [x] 5)Spring Boot
 - [x] 6)Spring MVC
-- [ ] 7)JPA / Hibernate
+- [X] 7)JPA / Hibernate
 - [x] 8)SQL / PostgreSQL
 - [x] 9)REST APIs
 - [ ] 10)Spring Security + JWT
@@ -23,22 +23,22 @@
 
 
 ## Spring Data JPA and Hibernate
-   1. [ ] JDBC vs ORM vs JPA vs Hibernate vs Spring Data JPA.
-   2. [ ] Entity lifecycle.
-   3. [ ] Entity relationships.
-   4. [ ] OneToOne, OneToMany, ManyToOne, ManyToMany.
-   5. [ ] Lazy vs Eager loading.
-   6. [ ] Cascade types.
-   7. [ ] Fetch types.
-   8. [ ] JPQL and native queries.
-   9. [ ] Derived query methods.
-   10. [ ] Pagination and sorting.
-   11. [ ] @Transactional.
-   12. [ ] Transaction propagation.
-   13. [ ] Transaction isolation.
-   14. [ ] First-level and second-level cache.
-   15. [ ] N+1 query problem.
-   16. [ ] Optimistic vs pessimistic locking.
-   17. [ ] Entity lifecycle callbacks.
-   18. [ ] Auditing.
-   19. [ ] Database indexing and query performance.
+   1. [X] JDBC vs ORM vs JPA vs Hibernate vs Spring Data JPA.
+   2. [X] Entity lifecycle.
+   3. [X] Entity relationships.
+   4. [X] OneToOne, OneToMany, ManyToOne, ManyToMany.
+   5. [X] Lazy vs Eager loading.
+   6. [X] Cascade types.
+   7. [X] Fetch types.
+   8. [X] JPQL and native queries.
+   9. [X] Derived query methods.
+   10. [X] Pagination and sorting.
+   11. [X] @Transactional.
+   12. [X] Transaction propagation.
+   13. [X] Transaction isolation.
+   14. [X] First-level and second-level cache.
+   15. [X] N+1 query problem.
+   16. [X] Optimistic vs pessimistic locking.
+   17. [X] Entity lifecycle callbacks.
+   18. [X] Auditing.
+   19. [X] Database indexing and query performance.
