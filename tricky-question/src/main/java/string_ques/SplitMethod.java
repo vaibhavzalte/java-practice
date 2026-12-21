@@ -1,6 +1,8 @@
+package string_ques;
+
 import java.util.Arrays;
 
-public class Prg {
+public class SplitMethod {
     public static void main(String[] args) {
        String str ="ac";
         String[] arr = str.split(",");
