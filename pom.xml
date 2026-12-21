@@ -23,7 +23,8 @@
 	</developers>
     <modules>
         <module>spring-jpa-learning</module>
-    </modules>
+	    <module>tricky-question</module>
+	</modules>
     <scm>
 		<connection/>
 		<developerConnection/>
