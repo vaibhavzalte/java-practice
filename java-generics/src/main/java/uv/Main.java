@@ -2,12 +2,12 @@ package uv;
 
 public class Main {
     public static void main(String[] args) {
-        Bike bikes = new Bike(new DomminarBike(), new TVS());
+        Bike<DomminarBike> bikes = new Bike<DomminarBike>(new DomminarBike(), new DomminarBike());
 
-        DomminarBike bike1 =(DomminarBike) bikes.getBike1();
-        TVS bike2 =(TVS) bikes.getBike2();
+        DomminarBike bike1 =bikes.getBike1();
+        DomminarBike bike2 =bikes.getBike2();
 
         bike1.getDomminarBikeName();
-        bike2.getTVSName();
+        bike2.getDomminarBikeName();
     }
 }
